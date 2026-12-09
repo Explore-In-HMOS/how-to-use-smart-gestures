@@ -1,0 +1,50 @@
+> **Note:** To access all shared projects, get information about environment setup, and view other guides, please visit [Explore-In-HMOS Index](https://github.com/Explore-In-HMOS/hmos-index).
+
+# How To Use Smart Gestures
+
+This app shows how to use smart gestures to change focus between components and click buttons.
+
+# Preview
+
+<div>
+  <img src="screenshots/1.png" width="25%">
+</div>
+
+# Use Cases
+
+- Use smart gestures to change focus between components and click buttons.
+
+# Technology
+
+## Stack
+
+- **Languages**: ArkTS, ArkUI
+- **Frameworks**: HarmonyOS SDK 6.1.0(23)
+- **Tools**: DevEco Studio Version 6.1.1.280
+
+## Required Permissions
+
+None
+
+# Directory Structure
+
+```
+entry/src/main/ets/
+├───entryability
+│       EntryAbility.ets
+├───entrybackupability
+│       EntryBackupAbility.ets
+└───pages
+        Index.ets
+```
+
+# Constraints and Restrictions
+
+## Supported Device
+
+* Huawei Watch 5
+
+# License
+
+**How To Use Smart Gestures** is distributed under the terms of the MIT License.
+See the [LICENSE](./LICENSE) for more information.
